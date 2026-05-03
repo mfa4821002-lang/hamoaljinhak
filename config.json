@@ -1,0 +1,6 @@
+{
+    "bot_token": "8614344781:AAEPfGAB74VDalorTb0cQCthchG91MynYzo",
+    "admin_chat_id": "8737132764",
+    "webhook_url": "https://your-server.com",
+    "port": 8080
+}
